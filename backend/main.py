@@ -20,14 +20,11 @@ app = FastAPI(
 
 import os
 
-# Enable CORS for Next.js frontend (Configurable via environment variable)
-origins_str = os.getenv("ALLOWED_ORIGINS", "http://localhost:3000")
-origins = [origin.strip() for origin in origins_str.split(",") if origin.strip()]
-
+# Enable CORS for Next.js frontend (Allow all origins for public API access)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=origins,
-    allow_credentials=True,
+    allow_origins=["*"],
+    allow_credentials=False,  # Must be False when using wildcard '*' origins
     allow_methods=["*"],
     allow_headers=["*"],
 )
