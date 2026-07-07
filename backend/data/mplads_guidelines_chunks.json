@@ -1,0 +1,27 @@
+[
+  {
+    "para_id": "MPLADS_1.1",
+    "rule_name": "Durable Assets",
+    "text": "MPLADS funds must only be used for the creation of durable assets of public utility. Durable assets include community centers, school buildings, drinking water systems, public toilets, roads, and bridges. Repair and maintenance works, purchase of inventory, or consumables are ineligible."
+  },
+  {
+    "para_id": "MPLADS_1.2",
+    "rule_name": "Public Land Ownership",
+    "text": "Assets under MPLADS can only be constructed on land owned by the government, local bodies (Gram Panchayats, Municipalities), or government institutions. Construction on private land or commercial properties is strictly prohibited."
+  },
+  {
+    "para_id": "MPLADS_2.1",
+    "rule_name": "Trust & Society Limit",
+    "text": "A maximum of Rs. 50 Lakhs per year can be allocated for creating assets owned by registered Trusts or Societies, provided the asset is for public welfare (e.g., schools, hospitals). Individual projects for a single Trust cannot exceed Rs. 50 Lakhs, and the cumulative yearly limit is Rs. 1 Crore."
+  },
+  {
+    "para_id": "MPLADS_3.1",
+    "rule_name": "SC/ST Area Allocation",
+    "text": "Members of Parliament must recommend works costing at least 15% of their annual entitlement (Rs. 75 Lakhs of Rs. 5 Crore) for areas inhabited by Scheduled Caste (SC) populations, and at least 7.5% (Rs. 37.5 Lakhs of Rs. 5 Crore) for areas inhabited by Scheduled Tribe (ST) populations."
+  },
+  {
+    "para_id": "MPLADS_4.1",
+    "rule_name": "Ineligible Projects",
+    "text": "The following projects are ineligible: construction of office buildings, residential quarters for staff, religious places/temples, memorial structures, land acquisition costs, and projects costing less than Rs. 1 Lakh unless specifically permitted."
+  }
+]

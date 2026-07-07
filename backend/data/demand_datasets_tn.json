@@ -1,0 +1,98 @@
+[
+  {
+    "id": "DEMAND_001",
+    "district": "Coimbatore",
+    "location": "Kinathukadavu",
+    "category": "Education",
+    "metric_name": "Student-to-Classroom Ratio",
+    "metric_value": 48.0,
+    "metric_unit": "students/classroom",
+    "comparative_stat": "District average is 30.0; State target is 35.0.",
+    "source": "MOCK/ILLUSTRATIVE — UDISE+ Simulation (2025)",
+    "date": "2025-10-12"
+  },
+  {
+    "id": "DEMAND_002",
+    "district": "Coimbatore",
+    "location": "Valparai",
+    "category": "Health",
+    "metric_name": "Distance to nearest PHC",
+    "metric_value": 12.4,
+    "metric_unit": "km",
+    "comparative_stat": "District average is 4.2 km; National norm is under 5.0 km.",
+    "source": "MOCK/ILLUSTRATIVE — TN Health Dept Simulation (2025)",
+    "date": "2025-08-15"
+  },
+  {
+    "id": "DEMAND_003",
+    "district": "Coimbatore",
+    "location": "Sulur",
+    "category": "Water",
+    "metric_name": "JJM Household Tap Coverage",
+    "metric_value": 38.5,
+    "metric_unit": "%",
+    "comparative_stat": "District average is 72.0%; State target is 100.0%.",
+    "source": "MOCK/ILLUSTRATIVE — Jal Jeevan Mission Dashboard Simulation (2026)",
+    "date": "2026-02-10"
+  },
+  {
+    "id": "DEMAND_004",
+    "district": "Coimbatore",
+    "location": "Pollachi",
+    "category": "Sanitation",
+    "metric_name": "Public Toilet Access Gap",
+    "metric_value": 150.0,
+    "metric_unit": "households/toilet",
+    "comparative_stat": "Target is less than 30 households/toilet in urban slums.",
+    "source": "MOCK/ILLUSTRATIVE — Swachh Bharat Mission (Urban) Simulation",
+    "date": "2025-12-05"
+  },
+  {
+    "id": "DEMAND_005",
+    "district": "Coimbatore",
+    "location": "Annur",
+    "category": "Roads",
+    "metric_name": "Unconnected Habitations Count",
+    "metric_value": 3.0,
+    "metric_unit": "villages",
+    "comparative_stat": "Annur has 3 habitations over 250 population without all-weather roads.",
+    "source": "MOCK/ILLUSTRATIVE — PMGSY Connectivity Survey Simulation",
+    "date": "2025-09-20"
+  },
+  {
+    "id": "DEMAND_006",
+    "district": "Coimbatore",
+    "location": "Thondamuthur",
+    "category": "Water",
+    "metric_name": "Groundwater Over-exploitation",
+    "metric_value": 112.0,
+    "metric_unit": "% extraction rate",
+    "comparative_stat": "Critical threshold is 90%; Thondamuthur is classified as Over-exploited.",
+    "source": "MOCK/ILLUSTRATIVE — Central Ground Water Board Simulation",
+    "date": "2025-11-30"
+  },
+  {
+    "id": "DEMAND_007",
+    "district": "Salem",
+    "location": "Mettur",
+    "category": "Water",
+    "metric_name": "JJM Household Tap Coverage",
+    "metric_value": 41.2,
+    "metric_unit": "%",
+    "comparative_stat": "District average is 65.5%; State target is 100.0%.",
+    "source": "MOCK/ILLUSTRATIVE — Jal Jeevan Mission Dashboard Simulation (2026)",
+    "date": "2026-03-01"
+  },
+  {
+    "id": "DEMAND_008",
+    "district": "Madurai",
+    "location": "Melur",
+    "category": "Health",
+    "metric_name": "Distance to nearest PHC",
+    "metric_value": 9.8,
+    "metric_unit": "km",
+    "comparative_stat": "District average is 3.9 km; National norm is under 5.0 km.",
+    "source": "MOCK/ILLUSTRATIVE — TN Health Dept Simulation (2025)",
+    "date": "2025-08-15"
+  }
+]

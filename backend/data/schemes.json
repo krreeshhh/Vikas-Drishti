@@ -1,0 +1,37 @@
+[
+  {
+    "scheme_code": "JJM",
+    "scheme_name": "Jal Jeevan Mission",
+    "categories": ["Water", "Drinking Water", "Sanitation"],
+    "keywords": ["drinking water", "tap connection", "borewell", "water tank", "pipeline", "water supply", "தண்ணீர்", "குடிநீர்"],
+    "description": "Aims to provide safe and adequate drinking water through individual household tap connections by 2024 to all households in rural India."
+  },
+  {
+    "scheme_code": "PMGSY",
+    "scheme_name": "Pradhan Mantri Gram Sadak Yojana",
+    "categories": ["Roads", "Road Infrastructure", "Bridges", "Connectivity"],
+    "keywords": ["road", "street", "culvert", "link road", "paved road", "tar road", "highway", "சாலை", "பாதை"],
+    "description": "A nationwide program to provide all-weather road connectivity to unconnected habitations in rural areas."
+  },
+  {
+    "scheme_code": "PMAY",
+    "scheme_name": "Pradhan Mantri Awas Yojana",
+    "categories": ["Housing", "Shelter"],
+    "keywords": ["house", "housing", "home", "slum clearance", "affordable housing", "வீடு", "இருப்பிடம்"],
+    "description": "An initiative by the Government of India in which affordable housing is provided to the urban and rural poor."
+  },
+  {
+    "scheme_code": "SBM",
+    "scheme_name": "Swachh Bharat Mission",
+    "categories": ["Sanitation", "Waste Management"],
+    "keywords": ["toilet", "latrine", "sewage", "garbage", "drainage", "dustbin", "wastewater", "சுகாதாரம்", "கழிப்பறை"],
+    "description": "A country-wide campaign to eliminate open defecation and improve solid and liquid waste management."
+  },
+  {
+    "scheme_code": "NHM",
+    "scheme_name": "National Health Mission",
+    "categories": ["Health", "Medical"],
+    "keywords": ["clinic", "hospital", "phc", "health center", "ambulance", "dispensary", "மருத்துவமனை", "சுகாதார நிலையம்"],
+    "description": "Focuses on providing affordable and quality healthcare services to rural and urban populations, including upgrading PHCs."
+  }
+]
