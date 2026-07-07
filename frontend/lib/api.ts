@@ -107,7 +107,8 @@ export interface DashboardStats {
   source_distribution: Record<string, number>;
 }
 
-const API_BASE = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000/api';
+const API_BASE = process.env.NEXT_PUBLIC_API_URL || 
+  (typeof window !== 'undefined' ? '/api' : 'http://localhost:8000/api');
 
 export async function fetchDashboardStats(district?: string): Promise<DashboardStats> {
   const url = district ? `${API_BASE}/dashboard/stats?district=${encodeURIComponent(district)}` : `${API_BASE}/dashboard/stats`;
