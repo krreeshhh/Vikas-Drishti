@@ -107,8 +107,18 @@ export interface DashboardStats {
   source_distribution: Record<string, number>;
 }
 
-const API_BASE = process.env.NEXT_PUBLIC_API_URL || 
+let baseUrl = process.env.NEXT_PUBLIC_API_URL || 
   (typeof window !== 'undefined' ? '/api' : 'http://localhost:8000/api');
+
+// Normalize API URL to strip trailing slashes
+baseUrl = baseUrl.replace(/\/+$/, '');
+
+// Ensure the URL ends with /api (unless it is already the relative path '/api')
+if (!baseUrl.endsWith('/api') && baseUrl !== '/api') {
+  baseUrl = `${baseUrl}/api`;
+}
+
+const API_BASE = baseUrl;
 
 export async function fetchDashboardStats(district?: string): Promise<DashboardStats> {
   const url = district ? `${API_BASE}/dashboard/stats?district=${encodeURIComponent(district)}` : `${API_BASE}/dashboard/stats`;
