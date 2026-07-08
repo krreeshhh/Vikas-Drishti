@@ -33,13 +33,14 @@ export default function CitizenSidebar() {
         isOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'
       }`}>
         {/* Logo Area */}
-        <div className="p-6 border-b border-border flex items-center justify-between">
+        <a href="/"> 
+          <div className="p-6 border-b border-border flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-full bg-emerald-600 text-white flex items-center justify-center font-bold text-lg border border-emerald-400">
               ना
             </div>
             <div>
-              <h1 className="font-heading text-lg font-bold tracking-tight text-text-primary leading-tight">सेतु | Setu</h1>
+              <h1 className="font-heading text-lg font-bold tracking-tight text-text-primary leading-tight">विकास दृष्टि | Vikas Drishti</h1>
               <p className="text-xs text-text-secondary font-sans">Citizen Portal</p>
             </div>
           </div>
@@ -53,6 +54,7 @@ export default function CitizenSidebar() {
             <X className="w-4 h-4" />
           </button>
         </div>
+        </a>
 
         {/* Profile Area (Citizen Specific) */}
         <div className="p-4 border-b border-border bg-background/50 flex items-center gap-3">

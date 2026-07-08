@@ -281,7 +281,7 @@ export default function Submit() {
             <div className="bg-card border border-border p-8 rounded-2xl shadow-xs select-none flex flex-col items-center justify-center space-y-8 min-h-[350px]">
               <div className="text-center">
                 <Loader2 className="w-8 h-8 text-primary animate-spin mx-auto mb-3" />
-                <h3 className="text-base font-bold text-text-primary">Setu Intelligence pipeline running</h3>
+                <h3 className="text-base font-bold text-text-primary">Vikas Drishti Intelligence pipeline running</h3>
                 <p className="text-xs text-text-secondary mt-1">Analyzing statutory requirements and local demand indicators...</p>
               </div>
 

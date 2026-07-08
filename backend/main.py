@@ -13,7 +13,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 app = FastAPI(
-    title="Setu Backend",
+    title="Vikas Drishti Backend",
     description="Production-grade MP Constituency Development-Planning platform API",
     version="2.0.0"
 )
@@ -36,14 +36,14 @@ app.include_router(dashboard.router)
 
 @app.on_event("startup")
 def on_startup():
-    logger.info("Starting up Setu FastAPI server...")
+    logger.info("Starting up Vikas Drishti FastAPI server...")
     initialize_db()
 
 @app.get("/")
 def read_root():
     return {
         "status": "online",
-        "platform": "Setu (v2)",
+        "platform": "Vikas Drishti (v2)",
         "region": "Tamil Nadu Constituency"
     }
 

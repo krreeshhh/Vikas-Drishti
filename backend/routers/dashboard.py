@@ -12,7 +12,7 @@ router = APIRouter(prefix="/api/dashboard", tags=["Dashboard"])
 def get_dashboard_stats(district: Optional[str] = None):
     """
     Computes dashboard analytics, budget calculations, quota targets,
-    and category/source distributions for Setu MP Dashboard.
+    and category/source distributions for Vikas Drishti MP Dashboard.
     """
     results = list(db_requests.values())
     if district:

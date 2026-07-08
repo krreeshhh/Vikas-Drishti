@@ -42,7 +42,7 @@ export default function Dashboard() {
         setRequests(requestsData);
       } catch (err: any) {
         console.error(err);
-        setError('Could not establish connection to the Setu backend. Please ensure the Python server is running on port 8000.');
+        setError('Could not establish connection to the Vikas Drishti backend. Please ensure the Python server is running on port 8000.');
       } finally {
         setLoading(false);
       }

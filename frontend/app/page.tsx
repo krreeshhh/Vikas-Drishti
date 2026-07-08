@@ -19,10 +19,10 @@ export default function Home() {
       <header className="px-6 py-2.5 md:py-3 flex items-center justify-between border-b border-border bg-card">
         <div className="flex items-center gap-3">
           <div className="w-9 h-9 rounded-full bg-primary text-slate-100 flex items-center justify-center font-bold border border-orange-400">
-            से
+            वि
           </div>
           <div>
-            <h1 className="font-heading text-lg font-bold tracking-tight text-text-primary leading-tight">सेतु | Setu</h1>
+            <h1 className="font-heading text-lg font-bold tracking-tight text-text-primary leading-tight">विकास दृष्टि | Vikas Drishti</h1>
             <p className="text-[10px] text-text-secondary font-sans uppercase tracking-wider font-semibold">Digital Constituency Platform</p>
           </div>
         </div>
@@ -129,7 +129,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="py-3 border-t border-border bg-card/50 text-center text-xs text-text-secondary select-none">
         <div className="max-w-4xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <span>&copy; 2026 Setu. National Informatics Simulation.</span>
+          <span>&copy; 2026 Vikas Drishti. National Informatics Simulation.</span>
           <div className="flex items-center gap-1.5 text-orange-500 font-semibold">
             <ShieldCheck className="w-4 h-4" />
             <span>{t('disclaimer.title')}</span>

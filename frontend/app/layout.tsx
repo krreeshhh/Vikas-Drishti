@@ -27,7 +27,7 @@ const notoTamil = Noto_Sans_Tamil({
 });
 
 export const metadata: Metadata = {
-  title: "Setu | Constituency Development Planning Portal",
+  title: "Vikas Drishti | Constituency Development Planning Portal",
   description: "Production-grade digital constituency development planning platform for Indian MPs.",
   icons: {
     icon: "/favicon.ico",

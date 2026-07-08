@@ -36,10 +36,10 @@ export default function Sidebar() {
         <div className="p-6 border-b border-border flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-full bg-primary text-white flex items-center justify-center font-bold text-lg border border-orange-400">
-              से
+              वि
             </div>
             <div>
-              <h1 className="font-heading text-lg font-bold tracking-tight text-text-primary leading-tight">सेतु | Setu</h1>
+              <h1 className="font-heading text-lg font-bold tracking-tight text-text-primary leading-tight">विकास दृष्टि | Vikas Drishti</h1>
               <p className="text-xs text-text-secondary font-sans">Constituency Planning</p>
             </div>
           </div>

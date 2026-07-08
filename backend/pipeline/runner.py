@@ -17,7 +17,7 @@ def run_pipeline(
     existing_results: List[Dict[str, Any]]
 ) -> PipelineResult:
     """
-    Runs the entire Setu pipeline for a single request.
+    Runs the entire Vikas Drishti pipeline for a single request.
     Thread-safe and deterministic where appropriate.
     """
     logger.info(f"Running pipeline for request {req_id}...")

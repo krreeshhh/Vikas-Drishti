@@ -95,7 +95,7 @@ export default function TopBar({ title, selectedDistrict, onDistrictChange }: To
               </h2>
               {/* Show compact logo text on mobile */}
               <h2 className="md:hidden text-sm font-bold font-heading text-text-primary leading-tight">
-                सेतु | Setu
+                विकास दृष्टि | Vikas Drishti
               </h2>
               <div className="hidden md:flex items-center gap-1 text-[10px] text-text-secondary mt-0.5">
                 <Building className="w-3 h-3 flex-shrink-0" />

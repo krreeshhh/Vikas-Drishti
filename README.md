@@ -1,6 +1,6 @@
-# Setu (v2) — God-Level Constituency Development Planning Platform
+# Vikas Drishti — God-Level Constituency Development Planning Platform
 
-Setu is a production-grade digital platform designed for Indian Members of Parliament (MPs) to optimize constituency development and manage public grievances. It automates compliance auditing under the national **MPLADS (Member of Parliament Local Area Development Scheme)** guidelines, matches representations to active central welfare schemes, validates local need using census/department indicators, clusters near-duplicate requests, and computes a transparent weighted priority score.
+Vikas Drishti is a production-grade digital platform designed for Indian Members of Parliament (MPs) to optimize constituency development and manage public grievances. It automates compliance auditing under the national **MPLADS (Member of Parliament Local Area Development Scheme)** guidelines, matches representations to active central welfare schemes, validates local need using census/department indicators, clusters near-duplicate requests, and computes a transparent weighted priority score.
 
 ---
 
@@ -27,7 +27,7 @@ Setu is a production-grade digital platform designed for Indian Members of Parli
 ## 📂 Repository Structure
 
 ```
-setu/
+vikas-drishti/
 ├── frontend/
 │   ├── app/                      # Next.js App Router (Layout, Landing, Submit, Dashboard, Details)
 │   ├── components/               # Layout shell (Sidebar, TopBar), Cards, Map, Badges, Panels
@@ -48,7 +48,7 @@ setu/
 ## 🏃‍♂️ Getting Started
 
 ### 1. Configure Environment variables
-Set up your `.env` file at the root of the project. If no API keys are provided, Setu defaults to `LLM_PROVIDER=mock` using a smart regex/keyword parser which lets you run the entire platform 100% offline.
+Set up your `.env` file at the root of the project. If no API keys are provided, Vikas Drishti defaults to `LLM_PROVIDER=mock` using a smart regex/keyword parser which lets you run the entire platform 100% offline.
 
 ```bash
 LLM_PROVIDER=mock
@@ -89,7 +89,7 @@ npm run dev
 ---
 
 ## 🔒 Simulation & Integrity Stubs
-Setu is built with digital transparency in mind. The following interfaces are stubbed for demonstration:
+Vikas Drishti is built with digital transparency in mind. The following interfaces are stubbed for demonstration:
 1. **Whisper / Bhashini Translation:** Simulates regional Tamil language audio translations locally.
-2. **State Emblem Badge:** Uses a customized monogram badge ("से/Setu"). *Replacing this with the official State Emblem of India requires explicit institutional authorization.*
+2. **State Emblem Badge:** Uses a customized monogram badge ("वि/Vikas Drishti"). *Replacing this with the official State Emblem of India requires explicit institutional authorization.*
 3. **Census Data Integrations:** Uses mock UDISE+ and JJM datasets flavored specifically for Tamil Nadu locations (Coimbatore, Salem, Madurai, Valparai, Sulur). All records include a `"source": "MOCK/ILLUSTRATIVE"` property.

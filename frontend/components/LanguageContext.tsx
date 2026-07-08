@@ -259,9 +259,9 @@ const TRANSLATIONS: Translations = {
     hi: 'सरकारी ग्रेड नागरिक तकनीक प्रोटोटाइप'
   },
   'landing.title': {
-    en: 'Setu Constituency Development & Planning Portal',
-    ta: 'சேது தொகுதி வளர்ச்சி & திட்டமிடல் தளம்',
-    hi: 'सेतु संसदीय क्षेत्र विकास और योजना पोर्टल'
+    en: 'Vikas Drishti Constituency Development & Planning Portal',
+    ta: 'விகாஸ் த்ரிஷ்டி தொகுதி வளர்ச்சி & திட்டமிடல் தளம்',
+    hi: 'विकास दृष्टि संसदीय क्षेत्र विकास और योजना पोर्टल'
   },
   'landing.desc': {
     en: 'Transparently bridging citizen grievances and constituency funding. Designed for Lok Sabha MPs to optimize MPLADS fund utilization under guidelines with RAG verification.',
@@ -279,7 +279,7 @@ const TRANSLATIONS: Translations = {
     hi: 'विकास अनुरोधों की समीक्षा करें, नियमों के तहत पात्रता की जांच करें, राष्ट्रीय कल्याण योजनाओं का मिलान करें, मांग हॉटस्पॉट और कोटा ट्रैक करें।'
   },
   'landing.staff_card.btn': {
-    en: 'Enter Admin Dashboard',
+    en: 'Enter MP Dashboard',
     ta: 'நிர்வாக டேஷ்போர்டுக்குள் செல்',
     hi: 'प्रवेश व्यवस्थापक डैशबोर्ड'
   },
@@ -579,7 +579,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
   const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    const savedLang = localStorage.getItem('setu-lang') as Language;
+    const savedLang = localStorage.getItem('vikas-drishti-lang') as Language;
     if (savedLang) {
       setLanguage(savedLang);
     }
@@ -588,7 +588,7 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     if (!mounted) return;
-    localStorage.setItem('setu-lang', language);
+    localStorage.setItem('vikas-drishti-lang', language);
   }, [language, mounted]);
 
   const t = (key: string): string => {

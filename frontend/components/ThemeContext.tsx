@@ -17,7 +17,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     // Read theme from localStorage, default to light
-    const savedTheme = localStorage.getItem('setu-theme') as Theme;
+    const savedTheme = localStorage.getItem('vikas-drishti-theme') as Theme;
     if (savedTheme) {
       setTheme(savedTheme);
     } else {
@@ -35,7 +35,7 @@ export function ThemeProvider({ children }: { children: React.ReactNode }) {
     } else {
       root.classList.remove('dark');
     }
-    localStorage.setItem('setu-theme', theme);
+    localStorage.setItem('vikas-drishti-theme', theme);
   }, [theme, mounted]);
 
   const toggleTheme = () => {
